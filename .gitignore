@@ -1,0 +1,18 @@
+# Java / Spring Boot
+target/
+*.log
+*.class
+*.jar
+
+# Eclipse
+.metadata
+.settings
+.classpath
+.project
+
+# Node (if any)
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
